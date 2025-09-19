@@ -1,0 +1,40 @@
+.btn-first{
+    width: 250px;
+    height: 100px;
+    color: #fff;
+    background-color: black;
+    font-size: 30px;
+    margin-left: 30px;
+    margin-top: 30px;
+    text-align: center;
+}
+.btn-second{
+    width: 250px;
+    height: 100px;
+    color: #fff;
+    background-color: rgb(20, 20, 20);
+    font-size: 30px;
+    margin-left: 30px;
+    margin-top: 30px;
+    text-align: center;
+}
+.hey{
+    width: 81%;
+    height: 250px;
+border-style: dotted;
+border-width: 20px;
+border-top-color: #fff ;
+    border-color: black;
+    background-color:#ffffffe1;
+    margin-left: 170px;
+    text-align: center;
+    
+}
+body{
+    text-align: center;
+    margin-left: 50px;
+}
+.say{
+      text-align: center;
+    margin-left: 50px;
+}
